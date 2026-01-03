@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Krishna | Video Editor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 30px 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 40px;
+      background: linear-gradient(90deg, #00f260, #0575e6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00f260; }
+      to { text-shadow: 0 0 25px #0575e6; }
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: block;
+      margin: 15px auto;
+      padding: 15px;
+      width: 90%;
+      max-width: 350px;
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #dd2476, #ff512f);
+    }
+
+    .box {
+      display: none;
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 15px;
+      margin: 10px auto;
+      max-width: 350px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Krishna</h1>
+    <p>Professional Video Editor | Shorts Specialist</p>
+
+    <button class="btn" onclick="toggle('contact')">📞 Contact Details</button>
+    <div id="contact" class="box">
+      <p><b>WhatsApp:</b> 7017356672</p>
+      <p><b>Email:</b> hollyacstatus@gmail.com</p>
+      <p><b>Instagram:</b> @impossible_kris</p>
+    </div>
+
+    <button class="btn" onclick="toggle('shorts')">🎬 YouTube Shorts Editing</button>
+    <div id="shorts" class="box">
+      <p>₹150 – ₹300 per short</p>
+      <p>High retention + Trending effects</p>
+    </div>
+
+    <button class="btn" onclick="toggle('reels')">📱 Instagram Reels Editing</button>
+    <div id="reels" class="box">
+      <p>₹200 per reel</p>
+      <p>Fast cuts + Viral captions</p>
+    </div>
+
+    <button class="btn" onclick="toggle('long')">🎥 Long Video Editing</button>
+    <div id="long" class="box">
+      <p>₹800 – ₹1500 (depends on length)</p>
+      <p>Professional transitions & color grading</p>
+    </div>
+
+    <button class="btn" onclick="toggle('why')">⭐ Why Choose Me?</button>
+    <div id="why" class="box">
+      <p>✔ Fast delivery</p>
+      <p>✔ Client satisfaction</p>
+      <p>✔ Trending edits</p>
+    </div>
+
+    <footer>
+      © 2026 Krishna | All Rights Reserved
+    </footer>
+  </div>
+
+  <script>
+    function toggle(id) {
+      const box = document.getElementById(id);
+      box.style.display = box.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
